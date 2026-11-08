@@ -2,19 +2,22 @@ import { Link } from "react-router-dom";
 import Seo from "../lib/Seo";
 import { PageHead } from "../components/ui";
 import CartonBuilder from "../components/CartonBuilder";
+import { routeMeta } from "../data/routes";
+
+const META = routeMeta("/tools/carton-builder/");
 
 export default function CartonBuilderPage() {
   return (
     <>
       <Seo
-        title="3D carton builder | Size, flat sheet and CBM | HH Enterprise"
-        description="Enter a carton's inside length, width and height and see it in 3D: closed, open or as the flat sheet before folding. Get the volume and a rough board area, then send the size for a quote."
+        title={META.title}
+        description={META.description}
         path="/tools/carton-builder/"
       />
       <PageHead
         trail={[["Guides", "/guides/"], ["3D carton builder", null]]}
-        title="Build your carton in 3D"
-        lead="Enter the inside size. Turn the carton, open it, or unfold it into the flat sheet it is cut from. Then send the size to us for a price."
+        title={META.h1}
+        lead={META.lead}
       />
       <section className="sec">
         <div className="wrap">

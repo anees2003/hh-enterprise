@@ -2,6 +2,9 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import Seo from "../lib/Seo";
 import { PageHead } from "../components/ui";
+import { routeMeta } from "../data/routes";
+
+const META = routeMeta("/tools/carton-cbm/");
 
 const fmt = (n, d) => (Number.isFinite(n) ? n.toLocaleString("en-PK", { maximumFractionDigits: d }) : "—");
 
@@ -15,14 +18,14 @@ export default function CbmCalculator() {
   return (
     <>
       <Seo
-        title="Carton volume (CBM) calculator | HH Enterprise"
-        description="Free carton volume calculator. Enter length, width, height and quantity to get CBM per carton and for your whole order."
+        title={META.title}
+        description={META.description}
         path="/tools/carton-cbm/"
       />
       <PageHead
         trail={[["Guides", "/guides/"], ["Carton volume calculator", null]]}
-        title="Carton volume calculator"
-        lead="Enter the carton size and the quantity. See the volume of one carton and of the whole order in cubic metres (CBM)."
+        title={META.h1}
+        lead={META.lead}
       />
       <section className="sec">
         <div className="wrap two-col">

@@ -1,16 +1,19 @@
 import Seo from "../lib/Seo";
 import { AsideQuote, PageHead, TickList } from "../components/ui";
 import Steps from "../components/Steps";
+import { routeMeta } from "../data/routes";
+
+const META = routeMeta("/process/");
 
 export default function Process() {
   return (
     <>
       <Seo
-        title="How to order packaging from us | Karachi"
-        description="How an order works at HH Enterprise: send your spec, get a plan and price, approve a sample, production and delivery."
+        title={META.title}
+        description={META.description}
         path="/process/"
       />
-      <PageHead trail={[["How an order works", null]]} title="How an order works" lead="From your first message to delivery in five steps. Here is what happens and what we need from you." />
+      <PageHead trail={[["How an order works", null]]} title={META.h1} lead={META.lead} />
       <section className="sec"><div className="wrap"><Steps /></div></section>
       <section className="sec sec--alt">
         <div className="wrap two-col">

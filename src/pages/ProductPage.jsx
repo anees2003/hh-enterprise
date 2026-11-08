@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import Seo, { faqSchema } from "../lib/Seo";
+import { routeMeta } from "../data/routes";
 import { PRODUCTS } from "../data/content";
 import { AsideQuote, Faq, PageHead, TickList } from "../components/ui";
 import NotFound from "./NotFound";
@@ -8,12 +9,13 @@ export default function ProductPage() {
   const { slug } = useParams();
   const p = PRODUCTS.find((x) => x.slug === slug);
   if (!p) return <NotFound />;
+  const meta = routeMeta(`/services/${p.slug}/`);
   const others = PRODUCTS.filter((q) => q.slug !== p.slug);
 
   return (
     <>
-      <Seo title={p.title} description={p.desc} path={`/services/${p.slug}/`} schema={[faqSchema(p.faq)]} />
-      <PageHead trail={[["Services", "/services/"], [p.name, null]]} title={p.name} lead={p.lead} />
+      <Seo title={meta.title} description={meta.description} path={meta.path} schema={[faqSchema(p.faq)]} />
+      <PageHead trail={[["Services", "/services/"], [p.name, null]]} title={meta.h1} lead={meta.lead} />
       <section className="sec">
         <div className="wrap two-col">
           <div className="prose">

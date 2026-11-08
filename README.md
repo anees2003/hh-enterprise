@@ -32,8 +32,9 @@ One-time setup in the repository on github.com:
 
 **2. Upload a ready "live" folder (any static hosting).**
 Build once, then upload everything inside `dist/` (not the `dist` folder itself) to the root of the
-hosting. Keep the hidden `.nojekyll` file. `404.html` is a copy of `index.html`, so deep links like
-`/contact/` open the app.
+hosting. Keep the hidden `.nojekyll` and `.htaccess` files. Every page has its own folder with an
+`index.html` (for example `about/index.html`), so direct links and refresh work on any static hosting;
+`404.html` and `.htaccess` (Apache/cPanel) handle addresses that do not exist.
 
     # PowerShell, for https://anees2003.github.io/hh-enterprise/
     $env:VITE_BASE="/hh-enterprise/"; $env:VITE_SITE_URL="https://anees2003.github.io/hh-enterprise"; npm run build
@@ -45,7 +46,8 @@ For the email form in a local build, copy `.env.example` to `.env.local` and fil
 
 **Own domain.** Set `VITE_BASE` to `/` and `VITE_SITE_URL` to `https://yourdomain.com` (as repository
 variables for the GitHub Actions deploy, or in the build command above), then build again.
-`sitemap.xml` and `robots.txt` are written by `scripts/postbuild.mjs` for whatever `VITE_SITE_URL` is.
+`sitemap.xml`, `robots.txt` and the per-page `index.html` files are written by `scripts/postbuild.mjs`
+for whatever `VITE_BASE` and `VITE_SITE_URL` are. Page titles and descriptions live in `src/data/routes.js`.
 
 ## Where things are
 

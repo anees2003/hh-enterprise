@@ -2,17 +2,20 @@ import { Link } from "react-router-dom";
 import Seo, { faqSchema } from "../lib/Seo";
 import { FAQ_GENERAL } from "../data/content";
 import { CtaBand, Faq, PageHead, ProductRows, SectionHead } from "../components/ui";
+import { routeMeta } from "../data/routes";
+
+const META = routeMeta("/services/");
 
 export default function Services() {
   return (
     <>
       <Seo
-        title="Packaging services in Karachi | Cartons, cones, tubes, cores"
-        description="Corrugated cartons, textile paper cones, paper tubes, printed cores and unit boxes made to size in Karachi, Pakistan."
+        title={META.title}
+        description={META.description}
         path="/services/"
         schema={[faqSchema(FAQ_GENERAL)]}
       />
-      <PageHead trail={[["Services", null]]} title="Everything we make" lead="Five product lines, all made to your size. Choose one to see what you can specify and what to send us." />
+      <PageHead trail={[["Services", null]]} title={META.h1} lead={META.lead} />
       <section className="sec">
         <div className="wrap">
           <ProductRows />

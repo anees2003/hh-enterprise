@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import Seo from "../lib/Seo";
+import { routeMeta } from "../data/routes";
 import { BUSINESS, GUIDES } from "../data/content";
 import { GUIDE_BODY } from "../data/guideBodies";
 import { SITE_URL } from "../lib/site";
@@ -11,6 +12,7 @@ export default function GuidePage() {
   const g = GUIDES.find((x) => x.slug === slug);
   if (!g || !GUIDE_BODY[slug]) return <NotFound />;
   const others = GUIDES.filter((o) => o.slug !== slug);
+  const meta = routeMeta(`/guides/${g.slug}/`);
 
   const schema = [{
     "@context": "https://schema.org",
@@ -25,8 +27,8 @@ export default function GuidePage() {
 
   return (
     <>
-      <Seo title={`${g.title} | HH Enterprise`} description={g.desc} path={`/guides/${g.slug}/`} schema={schema} type="article" />
-      <PageHead trail={[["Guides", "/guides/"], [g.nav, null]]} title={g.title} lead={g.summary} />
+      <Seo title={meta.title} description={meta.description} path={meta.path} schema={schema} type={meta.type} />
+      <PageHead trail={[["Guides", "/guides/"], [g.nav, null]]} title={meta.h1} lead={meta.lead} />
       <section className="sec">
         <div className="wrap two-col">
           <article className="prose"><Prose html={GUIDE_BODY[slug]} /></article>

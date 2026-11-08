@@ -5,6 +5,9 @@ import { BUSINESS, PRODUCTS } from "../data/content";
 import { waLink } from "../lib/site";
 import { PageHead } from "../components/ui";
 import { WhatsAppIcon } from "../components/Icons";
+import { routeMeta } from "../data/routes";
+
+const META = routeMeta("/contact/");
 
 // Free key from web3forms.com for the business email. It is meant to be public (it can only
 // send mail to the address it was created for). Without it the form falls back to mailto.
@@ -91,14 +94,14 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact and quote request | HH Enterprise, Karachi"
-        description="Request a quote for corrugated cartons, paper cones, tubes, printed cores or unit boxes. Call, WhatsApp or email HH Enterprise in Karachi."
+        title={META.title}
+        description={META.description}
         path="/contact/"
       />
       <PageHead
         trail={[["Contact", null]]}
-        title="Ask for a quote"
-        lead={FORM_KEY ? "Fill in what you know. Your request goes to our email and opens on WhatsApp, so we can reply on whichever you check first." : "Fill in what you know. The form opens WhatsApp or your email with your message ready to send. Nothing is stored on this website."}
+        title={META.h1}
+        lead={FORM_KEY ? "Fill in what you know. Your request goes to our email and opens on WhatsApp, so we can reply on whichever you check first." : META.lead}
       />
       <section className="sec">
         <div className="wrap two-col">

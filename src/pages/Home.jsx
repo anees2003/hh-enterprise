@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Seo from "../lib/Seo";
+import { routeMeta } from "../data/routes";
 import { BUSINESS, CLIENTS } from "../data/content";
 import { SITE_URL, hasWebGL, prefersReducedMotion } from "../lib/site";
 import Story, { HeroStatic } from "../components/Story";
@@ -25,13 +26,15 @@ const SCHEMA = [{
   areaServed: { "@type": "Country", name: "Pakistan" },
 }];
 
+const META = routeMeta("/");
+
 export default function Home() {
   const [use3D] = useState(() => hasWebGL() && !prefersReducedMotion());
   return (
     <>
       <Seo
-        title="Corrugated cartons and paper cones in Karachi | HH Enterprise"
-        description="HH Enterprise makes corrugated cartons, paper cones, tubes, printed cores and unit boxes in Karachi for textile mills, brands and exporters across Pakistan."
+        title={META.title}
+        description={META.description}
         path="/"
         schema={SCHEMA}
       />

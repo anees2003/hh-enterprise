@@ -3,19 +3,22 @@ import Seo from "../lib/Seo";
 import { INDUSTRIES } from "../data/content";
 import { productBySlug } from "../lib/site";
 import { CtaBand, PageHead, TickList } from "../components/ui";
+import { routeMeta } from "../data/routes";
+
+const META = routeMeta("/industries/");
 
 export default function Industries() {
   return (
     <>
       <Seo
-        title="Packaging for textile, FMCG, electrical and export | Karachi"
-        description="How packaging needs differ for textile mills, FMCG brands, electrical makers, foil and film converters and exporters in Pakistan."
+        title={META.title}
+        description={META.description}
         path="/industries/"
       />
       <PageHead
         trail={[["Industries", null]]}
-        title="Packaging for Pakistan's industries"
-        lead="Textile mills, FMCG brands, electrical makers, film and foil converters and exporters all pack differently. Here is what each usually needs."
+        title={META.h1}
+        lead={META.lead}
       />
       {INDUSTRIES.map((i, idx) => (
         <section key={i.id} className={`sec${idx % 2 ? " sec--alt" : ""}`} id={i.id}>

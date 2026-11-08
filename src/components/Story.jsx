@@ -1,11 +1,14 @@
 import { lazy } from "react";
 import { Link } from "react-router-dom";
 import { BUSINESS } from "../data/content";
+import { routeMeta } from "../data/routes";
 import { story } from "../lib/story";
 import { waLink } from "../lib/site";
 import CartonCSS from "./CartonCSS";
 import ScrollScene from "./ScrollScene";
 import { WhatsAppIcon } from "./Icons";
+
+const HOME = routeMeta("/");
 
 // The 3D scene is a separate chunk: the rest of the page does not wait for it.
 const Scene = lazy(() => import("../three/Scene"));
@@ -15,10 +18,8 @@ const RANGES = [[-1, 0.2], [0.24, 0.44], [0.48, 0.74], [0.78, 2]];
 
 const BEATS = [
   <>
-    <h1>Strong packaging, made in Karachi.</h1>
-    <p className="hero-lead">
-      Corrugated cartons, paper cones, tubes, printed cores and unit boxes for textile mills, factories, brands and exporters across Pakistan.
-    </p>
+    <h1>{HOME.h1}</h1>
+    <p className="hero-lead">{HOME.lead}</p>
     <div className="btn-row">
       <Link className="btn btn--primary" to="/contact/#quote">Request a quote</Link>
       <Link className="btn btn--ghost" to="/services/">See what we make</Link>
@@ -73,10 +74,8 @@ export function HeroStatic() {
     <section className="hero">
       <div className="wrap hero-grid">
         <div>
-          <h1>Strong packaging, made in Karachi.</h1>
-          <p className="hero-lead">
-            Corrugated cartons, paper cones, tubes, printed cores and unit boxes for textile mills, factories, brands and exporters across Pakistan.
-          </p>
+          <h1>{HOME.h1}</h1>
+          <p className="hero-lead">{HOME.lead}</p>
           <div className="btn-row">
             <Link className="btn btn--primary" to="/contact/#quote">Request a quote</Link>
             <Link className="btn btn--ghost" to="/services/">See what we make</Link>

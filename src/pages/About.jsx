@@ -2,19 +2,22 @@ import { Link } from "react-router-dom";
 import Seo from "../lib/Seo";
 import { BUSINESS, CLIENTS } from "../data/content";
 import { CtaBand, LogoChip, PageHead, SectionHead } from "../components/ui";
+import { routeMeta } from "../data/routes";
+
+const META = routeMeta("/about/");
 
 export default function About() {
   return (
     <>
       <Seo
-        title="About HH Enterprise | Packaging maker in Karachi"
-        description="HH Enterprise is a Karachi packaging manufacturer making corrugated cartons, paper cones, tubes and printed cores for Pakistani businesses."
+        title={META.title}
+        description={META.description}
         path="/about/"
       />
       <PageHead
         trail={[["About", null]]}
-        title="A Karachi packaging maker built on trust"
-        lead="HH Enterprise makes corrugated cartons, boxes, sheets, paper cones, tubes and printed cores for businesses across Pakistan."
+        title={META.h1}
+        lead={META.lead}
       />
       <section className="sec">
         <div className="wrap two-col">

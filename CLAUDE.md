@@ -7,7 +7,8 @@ converters, exporters. Goal: inform and get a quote request (WhatsApp first).
 ## Stack and commands
 React 18, Vite 5, react-router-dom 6, three 0.170 with @react-three/fiber 8, Lenis, GSAP ScrollTrigger.
 - `npm run dev`: dev server
-- `npm run build`: production build into `dist/` (also writes `dist/404.html` for GitHub Pages deep links)
+- `npm run build`: production build into `dist/`; `scripts/postbuild.mjs` then writes one prerendered
+  `index.html` per route, `404.html`, `.htaccess`, `sitemap.xml` and `robots.txt` (see "Pages and routes")
 - `npm run preview`: serve the build
 Deploy: `.github/workflows/deploy.yml` (GitHub Pages). `VITE_BASE` sets the base path (default `/`).
 
@@ -28,6 +29,17 @@ reduced-motion fallbacks render. Not yet checked on a real phone or a low-end GP
 - `components/ScrollScene.jsx`: shared pinned scroll section (board frame, canvas, text beats, labels).
   `Story.jsx` (hero) and `Scenes.jsx` (`BoardStory`, `ConeStory`) use it. `CartonBuilder.jsx` is the builder UI,
   used on the home page (`compact`) and at `/tools/carton-builder/`.
+
+## Pages and routes
+`src/data/routes.js` is the single list of pages: path, title, description, h1, lead (products and guides
+come from `content.js`). The pages read their `<Seo>` and `PageHead` text from it (`routeMeta(path)`), and
+`scripts/postbuild.mjs` uses the same list for `sitemap.xml` and to write `dist/<route>/index.html` for
+every route: a copy of the built `index.html` with that page's title, description, canonical and og tags,
+and a small static body in `#root` (h1, lead, main links). So pages open directly and on refresh on any
+static hosting, not only GitHub Pages. `createRoot` replaces the static body; while JavaScript runs it is
+hidden (`.js .prerender`, inline in `index.html`), without JavaScript it shows. `404.html` stays the plain
+template; `.htaccess` (`ErrorDocument 404 <base>404.html`) covers Apache/cPanel. Adding a page: add it to
+`routes.js` and `App.jsx`.
 
 ## How the 3D scenes work
 `ScrollScene` renders a tall section with a sticky stage. A GSAP ScrollTrigger writes progress 0..1 into a

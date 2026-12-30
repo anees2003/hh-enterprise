@@ -44,7 +44,7 @@ export default function Home() {
         <div className="wrap clients-in">
           <p>Packaging for Pakistani mills and brands</p>
           <div className="logo-row">
-            {CLIENTS.slice(0, 8).map((c) => <LogoChip key={c.slug} slug={c.slug} name={c.name} />)}
+            {CLIENTS.slice(0, 8).map((c) => <LogoChip key={c.slug} slug={c.slug} name={c.name} image={c.image} />)}
             <Link className="small" to="/about/#clients" style={{ marginLeft: 6, fontWeight: 700 }}>All customers</Link>
           </div>
         </div>

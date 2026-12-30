@@ -308,65 +308,267 @@ export const INDUSTRIES = [
 ];
 
 export const CLIENTS = [
+  // --- Original Website Clients ---
   {
-    "slug": "fay",
-    "name": "Fay",
-    "desc": "Hygiene and household products"
+    slug: "fay",
+    name: "Fay",
+    desc: "Hygiene and household products"
   },
   {
-    "slug": "gulshan-sardar",
-    "name": "Gulshan Sardar Textile Industries",
-    "desc": "Home textiles, flannel and sheeting"
+    slug: "gulshan-sardar",
+    name: "Gulshan Sardar Textile Industries",
+    desc: "Home textiles, flannel and sheeting"
   },
   {
-    "slug": "mughal-foil",
-    "name": "Mughal Aluminium Foil",
-    "desc": "Aluminium foil, cling film and stretch film"
+    slug: "organic-textile",
+    name: "Organic Textile Company",
+    desc: "Fabrics, craft supplies and gifts",
+    image: "img/organic-textile.png"
   },
   {
-    "slug": "peridot",
-    "name": "Peridot Products",
-    "desc": "Shoe care and household brands"
+    slug: "mughal-foil",
+    name: "Mughal Aluminium Foil",
+    desc: "Aluminium foil, cling film and stretch film"
   },
   {
-    "slug": "rohaz",
-    "name": "Rohaz Industries",
-    "desc": "Electrical insulation, wire and capacitors"
+    slug: "peridot",
+    name: "Peridot Products",
+    desc: "Shoe care and household brands"
   },
   {
-    "slug": "diamond-terry",
-    "name": "Diamond Terry Exporters",
-    "desc": "Terry cloth and towel exports"
+    slug: "rohaz",
+    name: "Rohaz Industries",
+    desc: "Electrical insulation, wire and capacitors"
   },
   {
-    "slug": "sabeel",
-    "name": "Sabeel Paper Cone",
-    "desc": "Paper cones"
+    slug: "diamond-terry",
+    name: "Diamond Terry Exporters",
+    desc: "Terry cloth and towel exports"
   },
   {
-    "slug": "arisons",
-    "name": "Arisons Packaging Industries",
-    "desc": "Stretch film and PP strapping"
+    slug: "sabeel",
+    name: "Sabeel Paper Cone",
+    desc: "Paper cones"
   },
   {
-    "slug": "al-barakah",
-    "name": "Al-Barakah Paper Cone",
-    "desc": "Paper cones"
+    slug: "arisons",
+    name: "Arisons Packaging Industries",
+    desc: "Stretch film and PP strapping"
   },
   {
-    "slug": "pearl-pack",
-    "name": "Pearl Pack Aluminium Foil",
-    "desc": "Aluminium foil"
+    slug: "al-barakah",
+    name: "Al-Barakah Paper Cone",
+    desc: "Paper cones"
   },
   {
-    "slug": "ezy",
-    "name": "EZY Stretch Wrap",
-    "desc": "Stretch wrap"
+    slug: "pearl-pack",
+    name: "Pearl Pack Aluminium Foil",
+    desc: "Aluminium foil"
   },
   {
-    "slug": "organic-textile",
-    "name": "Organic Textile Company",
-    "desc": "Fabrics, craft supplies and gifts"
+    slug: "ezy",
+    name: "EZY Stretch Wrap",
+    desc: "Stretch wrap"
+  },
+  {
+    slug: "organic-meat-company",
+    name: "The Organic Meat Company Ltd.",
+    desc: "Halal red meat and offal exporters"
+  },
+
+  // --- Newly Requested Clients ---
+  {
+    slug: "farhan-industries",
+    name: "Farhan Industries",
+    desc: "Medical disposables, cotton wool and hygiene care"
+  },
+  {
+    slug: "filly",
+    name: "Filly",
+    desc: "Women's apparel, handbags and footwear"
+  },
+  {
+    slug: "manis",
+    name: "Mani's (Mani Brothers Foods)",
+    desc: "Packaged crispy snacks, nimko and roasted peanuts"
+  },
+  {
+    slug: "rayyan-international",
+    name: "Rayyan International",
+    desc: "Freight forwarding, logistics and supply chain"
+  },
+  {
+    slug: "al-rehman-decoration",
+    name: "Al Rehman Decoration",
+    desc: "Home decor, tableware and event styling"
+  },
+  {
+    slug: "inayat-and-sons",
+    name: "Inayat & Sons (Pvt.) Ltd.",
+    desc: "Agricultural machinery, chemicals and industrial supply"
+  },
+  {
+    slug: "kassim-tex",
+    name: "Kassim Textiles (Pvt.) Ltd.",
+    desc: "Denim fabric and yarn manufacturing"
+  },
+
+  // --- Additional Portfolio Clients (From Slide) ---
+  {
+    slug: "habitt",
+    name: "Habitt (Universal Retail)",
+    desc: "Home furniture, kitchenware and lifestyle retail"
+  },
+  {
+    slug: "dawood-tex",
+    name: "Dawood Tex",
+    desc: "Home textiles, hospitality and institutional linens"
+  },
+  {
+    slug: "mn-paper-core",
+    name: "MN Paper Core Industry",
+    desc: "Industrial paper cores and tubes"
+  },
+  {
+    slug: "himalayan-salt",
+    name: "Himalayan Salt",
+    desc: "Edible pink salt and mineral exports"
+  },
+  {
+    slug: "marva-exports",
+    name: "Marva Exports",
+    desc: "Textile and garment exports",
+    image: "img/marva-exports.png"
+  },
+  {
+    slug: "mahnoor-foods",
+    name: "Mahnoor Food Industries",
+    desc: "Fruit nectars, basil seed drinks and beverages"
+  },
+  {
+    slug: "adeel-international",
+    name: "Adeel International",
+    desc: "Garments exports"
+  },
+  {
+    slug: "aroma-garments",
+    name: "Aroma Garments",
+    desc: "Apparel and knitwear manufacturing"
+  },
+  {
+    slug: "premium-polymers",
+    name: "Premium Polymers",
+    desc: "Plastic packaging and polymer compounds"
+  },
+  {
+    slug: "bouyesh",
+    name: "Bouyesh (House of Fragrance)",
+    desc: "Extrait de parfum, oud and fine fragrances"
+  },
+  {
+    slug: "mashallah-paper-core",
+    name: "Mashallah Paper Core Ind.",
+    desc: "Industrial paper cores and winding tubes"
+  },
+  {
+    slug: "royal",
+    name: "Royal",
+    desc: "Consumer and industrial packaging products"
+  },
+  {
+    slug: "Jilani International Corp.",
+    name: "Jilani International Corp.",
+    desc: "flexible packaging, mainly bread wrappers, shopping bags and shrink films."
+  },
+  {
+    slug: "euro-cool-chain",
+    name: "Euro Cool Chain",
+    desc: "Competitive Temperature Controlled Warehousing.",
+    image: "img/euro-cool-chain.png"
+  },
+  {
+    slug: "sharen-paper-core",
+    name: "Sharen Paper Core",
+    desc: "Spiral paper cores and tubes"
+  },
+  {
+    slug: "apple-associate",
+    name: "Apple Associate",
+    desc: "Commercial trading and corporate supply"
+  },
+  {
+    slug: "peracha-engineering",
+    name: "Peracha Engineering Co.",
+    desc: "Automotive components and precision engineering",
+    image: "img/peracha-engineering.png"
+  },
+  {
+    slug: "zafar-industries",
+    name: "Zafar Industries",
+    desc: "Quilted bedding, home textiles and furnishings"
+  },
+  {
+    slug: "chamman-packages",
+    name: "Chamman Packages",
+    desc: "Printing and packaging solutions"
+  },
+  {
+    slug: "tulip-towel",
+    name: "Tulip Towel Industries",
+    desc: "Hospitality terry towels and bathrobes",
+    image: "img/tulip-towel.png"
+  },
+  {
+    slug: "rahat-foods",
+    name: "Rahat Foods",
+    desc: "Confectionery, savories and packaged food products"
+  },
+  {
+    slug: "al-farqan-traders",
+    name: "Al Farqan Traders",
+    desc: "Paper board and packaging material supply"
+  },
+  {
+    slug: "alieo-textile",
+    name: "Alieo Textile Accessories",
+    desc: "Paper board and textile accessories"
+  },
+  {
+    slug: "alpha-enterprise",
+    name: "Alpha Enterprise",
+    desc: "Industrial supply and commercial trading"
+  },
+  {
+    slug: "mehran-paper-core",
+    name: "Mehran Paper Core",
+    desc: "Paper cores, tubes and corrugated paper products"
+  },
+  {
+    slug: "madina-paper-core",
+    name: "Madina Paper Core",
+    desc: "Industrial paper cones and cores"
+  },
+  {
+    slug: "zynan-enterprise",
+    name: "Zynan Enterprise",
+    desc: "Commercial trading and packaging supply"
+  },
+  {
+    slug: "HoloTech Printers",
+    name: "HoloTech Printers",
+    desc: "Commercial offset printing and packaging boxes"
+  },
+
+  {
+    slug: "Dawood Text",
+    name: "Dawood Text",
+    desc: "Home textiles and Garmnets Exports"
+  },
+
+  {
+    slug: "MN Paper Cone Industry",
+    name: "MN Paper Cone Industry",
+    desc: "Industrial paper cones and cores"
   }
 ];
 

@@ -74,10 +74,10 @@ export function ProductRows({ items = PRODUCTS }) {
   );
 }
 
-export function LogoChip({ slug, name }) {
+export function LogoChip({ slug, name, image }) {
   return (
     <span className="logo-chip">
-      <img src={asset(`img/${slug}.webp`)} alt={`${name} logo`} loading="lazy" />
+      <img src={asset(image || `img/${slug}.webp`)} alt={`${name} logo`} loading="lazy" />
     </span>
   );
 }

@@ -49,7 +49,7 @@ export default function About() {
           <ul className="cgrid" id="clients">
             {CLIENTS.map((c) => (
               <li key={c.slug}>
-                <LogoChip slug={c.slug} name={c.name} />
+                <LogoChip slug={c.slug} name={c.name} image={c.image} />
                 <div><strong>{c.name}</strong><span>{c.desc}</span></div>
               </li>
             ))}

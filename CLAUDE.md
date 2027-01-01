@@ -94,7 +94,7 @@ It sits in page flow, so at scroll 0 the hero starts one bar lower and pins once
 ## Content rules
 - Do not invent facts about the company: no founding year, capacity, certifications, client counts,
   lead times or minimum orders. Say "ask us" or leave out.
-- Contact details come from `BUSINESS` in `content.js` (phone/WhatsApp +92 321 2564714, hhe786pk@gmail.com,
+- Contact details come from `BUSINESS` in `content.js` (phone/WhatsApp +92 318 8285756, hhe786pk@gmail.com,
   Gulberg, Karachi). Keep them in one place.
 - Guide text is general industry information. Flag anything that needs the owner to confirm.
 - The quote form has no backend: it builds a message and opens WhatsApp or the email app.

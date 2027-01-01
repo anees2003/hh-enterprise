@@ -4,9 +4,10 @@ export const BUSINESS = {
   "short": "HH Enterprise",
   "tagline": "Strength in every package, trust in every delivery",
   "tagline_ur": "ہر پیکج میں مضبوطی، ہر ڈیلیوری میں بھروسہ",
-  "phone_display": "+92 321 2564714",
-  "phone_tel": "+923212564714",
-  "wa": "923212564714",
+  "phone_display": "+92 318 8285756",
+  "phone_tel": "+923188285756",
+  "wa_display": "+92 318 8285756",
+  "wa": "923188285756",
   "email": "hhe786pk@gmail.com",
   "address": "Gulberg, Karachi, Sindh, Pakistan",
   "maps": "https://www.google.com/maps/search/?api=1&query=Gulberg%2C+Karachi%2C+Pakistan"

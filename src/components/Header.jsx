@@ -62,7 +62,7 @@ export default function Header() {
           >
             {dark ? <SunIcon /> : <MoonIcon />}
           </button>
-          <button className="menu-btn" type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="site-nav" aria-label="Menu">
+          <button className="menu-btn" type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="site-nav" aria-label={open ? "Close menu" : "Open menu"}>
             <MenuIcon />
           </button>
         </div>

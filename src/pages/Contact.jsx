@@ -158,7 +158,7 @@ export default function Contact() {
               <h3>Talk to us</h3>
               <ul className="ticks" style={{ gap: 14 }}>
                 <li><strong>Phone</strong><br /><a href={`tel:${BUSINESS.phone_tel}`}>{BUSINESS.phone_display}</a></li>
-                <li><strong>WhatsApp</strong><br /><a href={waLink()} target="_blank" rel="noopener">{BUSINESS.phone_display}</a></li>
+                <li><strong>WhatsApp</strong><br /><a href={waLink()} target="_blank" rel="noopener">{BUSINESS.wa_display}</a></li>
                 <li><strong>Email</strong><br /><a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a></li>
                 <li><strong>Address</strong><br /><a href={BUSINESS.maps} target="_blank" rel="noopener">{BUSINESS.address}</a></li>
               </ul>
